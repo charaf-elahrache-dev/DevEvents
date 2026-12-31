@@ -16,3 +16,8 @@ The React Compiler is not enabled on this template because of its impact on dev 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
 # DevEvents
 Application React de gestion des événements
+## Feature: Edit Event
+
+- Modifier les informations d'un événement.
+- Modifier le titre et la description.
+- Mettre à jour la date, le lieu et la catégorie.
